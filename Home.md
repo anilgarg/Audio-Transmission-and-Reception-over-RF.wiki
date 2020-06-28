@@ -2,4 +2,4 @@ This work implemented an audio transmission and reception system that is working
 
 Using the suggested method, wireless transmission of large amounts of audio data at low speed (symbol rate) from transmitter to receiver is possible. This audio transmission link is very useful in a security operation in enemy captured areas. Digital transmission of voice signal provides the flexibility of encoding the decoding the signal by different compression and companding techniques so that more data can be transfer with the same bandwidth with high quality. The proof of concept (POC) is done on the evaluation board (CC1310 launchpad) with PCB mounted antenna (868Mhz@Monopole) at 14dbm(25mW) transmitting power.
 
-Online demonstration is available on the following Path: https://www.youtube.com/watch?v=SuZd2ceyKfo
+Online demonstration is available on the following Path: https://www.youtube.com/watch?v=i4fzVxK4Fyc
